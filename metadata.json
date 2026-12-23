@@ -1,0 +1,6 @@
+{
+  "name": "Cutmind",
+  "description": "Prompt-driven professional video editor and multimodal analysis studio powered by AI reasoning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
